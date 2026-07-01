@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6d0187/T/v1
+canonical_location: https://kanripo.org/bkk/KR6d0187/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 天台傳佛心印記
+  identifiers:
+    krp: KR6d0187
+    cbeta: T46n1938
+    cbeta_old_id: T46n1938
+    authorityid: CA0003237
+    json_key: T1938
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T46/T46n1938.xml
+    old_id: T46n1938
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0187_000-T.yaml, hash: 'sha256:38c27de4da891bfcd8ceab19b98b05b8420df75b81c10350bc643aebd33d8862'}
+  - {seq: 1, filename: KR6d0187_001-T.yaml, hash: 'sha256:17fbe07a49753fda45c18742d4dcdaef3e9f440f00a446ba00f18a9fdc35aba9'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6d0187_000-T.markers.yaml, hash: 'sha256:4a3a366c33ce8d0d7439b98d6a13ae9564bf35eddce9e269e2fd09c4af263c3f'}
+  - {seq: 1, role: markers, filename: assets/KR6d0187_001-T.markers.yaml, hash: 'sha256:ca14c02bb3faa0de3b990fe5a69642993e765cb49d024abcb706e10ca39ef2b3'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0187_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3948
+  label: 天台傳佛心印記
+  type: juan
+  level: 1
+hash: sha256:df3eb4bc290d8e59468dd1b8f4551b80e260d63eadb084584fbea4cbf15c116c
