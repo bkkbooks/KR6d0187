@@ -17,9 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6d0187_000.yaml, hash: 'sha256:38c27de4da891bfcd8ceab19b98b05b8420df75b81c10350bc643aebd33d8862'}
-  - {seq: 1, filename: KR6d0187_001.yaml, hash: 'sha256:63dad43b1d80f49723bd6cf922e92fb3806e264cef92c13f59a41060f08b262c'}
+  - {seq: 1, filename: KR6d0187_001.yaml, hash: 'sha256:17fbe07a49753fda45c18742d4dcdaef3e9f440f00a446ba00f18a9fdc35aba9'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6d0187_001.markers.yaml, hash: 'sha256:e7ed22034d88d3f471443ba7bdd8314ddc4519e7c433abd617dc717f6f1bc9af'}
+  - {seq: 0, role: markers, filename: assets/KR6d0187_000.markers.yaml, hash: 'sha256:40f72cc789c6d660de06558f867c5132c1bab0f6c78a713f9c1777fce96d32a6'}
+  - {seq: 1, role: markers, filename: assets/KR6d0187_001.markers.yaml, hash: 'sha256:96da175c0e33f23209f1e9a574656d65462409915260601f7598359d4bc26726'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,9 +32,6 @@ table_of_contents:
   label: 天台傳佛心印記
   type: juan
   level: 1
-hash: sha256:95fcdcc8d9f1f4e05a0605dd6d254ed9430ea4e02e48332257b15e3142810914
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:51b4948bf627956b3cce877fff396fd96a9531b28f884cd12b4ca14418e3b088
 editions:
 - short: T
