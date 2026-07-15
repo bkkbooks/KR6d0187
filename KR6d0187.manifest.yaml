@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6d0187/v1
 canonical_location: https://kanripo.org/bkk/KR6d0187/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 天台傳佛心印記
   identifiers:
@@ -17,10 +17,10 @@ metadata:
 assets:
   parts:
   - {seq: 0, filename: KR6d0187_000.yaml, hash: 'sha256:38c27de4da891bfcd8ceab19b98b05b8420df75b81c10350bc643aebd33d8862'}
-  - {seq: 1, filename: KR6d0187_001.yaml, hash: 'sha256:17fbe07a49753fda45c18742d4dcdaef3e9f440f00a446ba00f18a9fdc35aba9'}
+  - {seq: 1, filename: KR6d0187_001.yaml, hash: 'sha256:cfb77cd0cefd3b37f248d8ec81af78784b53b5758c2524ab7ffc8abca5921ed8'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6d0187_000.markers.yaml, hash: 'sha256:40f72cc789c6d660de06558f867c5132c1bab0f6c78a713f9c1777fce96d32a6'}
-  - {seq: 1, role: markers, filename: assets/KR6d0187_001.markers.yaml, hash: 'sha256:96da175c0e33f23209f1e9a574656d65462409915260601f7598359d4bc26726'}
+  - {seq: 1, role: markers, filename: assets/KR6d0187_001.markers.yaml, hash: 'sha256:e2671821872cc90ed0de9385221a1c3b26ef3c6519ba0356c343d739990c56cc'}
 table_of_contents:
 - ref:
     seq: 1
@@ -32,6 +32,9 @@ table_of_contents:
   label: 天台傳佛心印記
   type: juan
   level: 1
-hash: sha256:51b4948bf627956b3cce877fff396fd96a9531b28f884cd12b4ca14418e3b088
+hash: sha256:9d34b45899fa4410c25769b5114870ecad6983601b27e43ef852bcb964ba336b
 editions:
 - short: T
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
